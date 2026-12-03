@@ -13,7 +13,7 @@ With intuitive drag-and-drop functionality, creating beautiful and informative d
 _This repository does not contain the actual source code of the Reveal SDK._
 
 ### Feedback
- - [Report a Bug](https://github.com/RevealBi/Reveal.Sdk/issues/new?assignees=&labels=%3Abug%3A+bug%2C%3Aheavy_plus_sign%3A+status%3A+new&template=bug_report.yml&title=%5BBUG%5D%3A+)
+ - [Report a Bug](https://github.com/RevealBi/Reveal.Sdk/issues/new?assignees=&labels=%3Abug%3A+bug%2C%3Aheavy_plus_sign%3A+status%3A+new&template=bug_report.yml&title=%5BBUG%5D%3A+). Fixes ship only in the latest release, so check that the bug reproduces on the latest version first. See [Version Support](https://help.revealbi.io/web/version-support/).
  - Request a new [new feature](https://github.com/RevealBi/Reveal.Sdk/issues/new?assignees=&labels=%3Atoolbox%3A+feature-request&template=feature_request.md&title=)
  - Upvote [popular feature requests](https://github.com/RevealBi/Reveal.Sdk/issues?q=is%3Aissue+is%3Aopen+label%3A%22%3Atoolbox%3A+feature-request%22)
  - Ask a question by starting [a discussion](https://github.com/RevealBi/Reveal.Sdk/discussions)

@@ -7,7 +7,7 @@ body:
   - type: input
     attributes:
       label: SDK Version
-      description: Version of the Reveal SDK the bug was found.
+      description: "Version of the Reveal SDK the bug was found in. Fixes ship only in the latest release, so check that the bug reproduces on the latest version. See [Version Support](https://help.revealbi.io/web/version-support/)."
     validations:
       required: true
   - type: dropdown
